@@ -1,5 +1,7 @@
 # Freshbos
 
+Thank you Wes! 
+
 Freshbos is open-source, self-hosted invoicing and accounting for freelancers
 and small businesses. It runs on your own Cloudflare account (Workers, a
 SQLite-backed Durable Object and R2), so your financial data stays in a
